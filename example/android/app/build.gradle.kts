@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.plu_flutter_example"
+    namespace = "com.lykhonis.image_crop_example"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
